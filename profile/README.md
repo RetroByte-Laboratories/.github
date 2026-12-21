@@ -2,9 +2,11 @@
 
 # 🚀 Welcome to RetroByte Laboratories!
 
-Hello! I'm Suripewepedie, a 12-year-old young developer and the founder of RetroByte Laboratories.
+Hello! I'm **suripewepedie**, a 12-year-old young developer and the founder of RetroByte Laboratories.
 
 I'm passionate about technology, Linux, artificial intelligence, programming, software development and innovation. I enjoy exploring new technologies and creating projects such as Linux-based operating systems, educational applications and other innovative software solutions with the help of modern development tools and AI.
+
+And my friend **Seigh-sword** made me to do this. Special thanks to **Seigh-sword**.
 
 ## 💡 Our Mission
 Our mission is to explore technology, develop useful software, encourage innovation and create opportunities for people who are passionate about programming and development.
